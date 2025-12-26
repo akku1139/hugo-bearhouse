@@ -73,6 +73,18 @@ td {
   padding: 5px;
 }
 
+/* thead {
+  position: sticky;
+  top: 0;
+  background-color: #1d1f27; /* body
+  z-index: 1;
+} */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
 img {
   max-width: 100%;
   height: auto;
